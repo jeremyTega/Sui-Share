@@ -1,0 +1,77 @@
+[
+  {
+    "id": "user1",
+    "name": "ShadowHunter",
+    "online": true,
+    "weapons": [
+      { "id": "wpn1", "name": "Laser Rifle", "power": 80, "img": "/assets/weapons/laser_rifle.png" },
+      { "id": "wpn2", "name": "Plasma Grenade", "power": 60, "img": "/assets/weapons/plasma_grenade.png" },
+      { "id": "wpn3", "name": "EMP Blaster", "power": 70, "img": "/assets/weapons/emp_blaster.png" }
+    ]
+  },
+  {
+    "id": "user2",
+    "name": "NightWolf",
+    "online": true,
+    "weapons": [
+      { "id": "wpn4", "name": "Photon Blade", "power": 95, "img": "/assets/weapons/photon_blade.png" },
+      { "id": "wpn5", "name": "Nano Shield", "power": 40, "img": "/assets/weapons/nano_shield.png" },
+      { "id": "wpn6", "name": "Energy Crossbow", "power": 75, "img": "/assets/weapons/energy_crossbow.png" },
+      { "id": "wpn7", "name": "Ion Spear", "power": 85, "img": "/assets/weapons/ion_spear.png" }
+    ]
+  },
+  {
+    "id": "user3",
+    "name": "IronFang",
+    "online": false,
+    "weapons": [
+      { "id": "wpn8", "name": "Rocket Launcher", "power": 100, "img": "/assets/weapons/rocket_launcher.png" },
+      { "id": "wpn9", "name": "Pulse Cannon", "power": 90, "img": "/assets/weapons/pulse_cannon.png" },
+      { "id": "wpn10", "name": "Nano Blade", "power": 65, "img": "/assets/weapons/nano_blade.png" }
+    ]
+  },
+  {
+    "id": "user4",
+    "name": "CyberViper",
+    "online": true,
+    "weapons": [
+      { "id": "wpn11", "name": "Venom Dagger", "power": 50, "img": "/assets/weapons/venom_dagger.png" },
+      { "id": "wpn12", "name": "Sonic Rifle", "power": 78, "img": "/assets/weapons/sonic_rifle.png" },
+      { "id": "wpn13", "name": "Cryo Grenade", "power": 68, "img": "/assets/weapons/cryo_grenade.png" },
+      { "id": "wpn14", "name": "Heat Ray", "power": 88, "img": "/assets/weapons/heat_ray.png" },
+      { "id": "wpn15", "name": "Gravity Hammer", "power": 95, "img": "/assets/weapons/gravity_hammer.png" }
+    ]
+  },
+  {
+    "id": "user5",
+    "name": "SteelRaven",
+    "online": false,
+    "weapons": [
+      { "id": "wpn16", "name": "Railgun", "power": 92, "img": "/assets/weapons/railgun.png" },
+      { "id": "wpn17", "name": "Shockwave Axe", "power": 85, "img": "/assets/weapons/shockwave_axe.png" },
+      { "id": "wpn18", "name": "Arc Pistol", "power": 55, "img": "/assets/weapons/arc_pistol.png" }
+    ]
+  },
+  {
+    "id": "user6",
+    "name": "VenomStrike",
+    "online": true,
+    "weapons": [
+      { "id": "wpn19", "name": "Toxic Bow", "power": 77, "img": "/assets/weapons/toxic_bow.png" },
+      { "id": "wpn20", "name": "Firestorm Launcher", "power": 93, "img": "/assets/weapons/firestorm_launcher.png" },
+      { "id": "wpn21", "name": "Plasma Sword", "power": 88, "img": "/assets/weapons/plasma_sword.png" },
+      { "id": "wpn22", "name": "Stealth Dagger", "power": 60, "img": "/assets/weapons/stealth_dagger.png" }
+    ]
+  },
+  {
+    "id": "user7",
+    "name": "OmegaRogue",
+    "online": true,
+    "weapons": [
+      { "id": "wpn23", "name": "Thunder Pike", "power": 83, "img": "/assets/weapons/thunder_pike.png" },
+      { "id": "wpn24", "name": "Flame Whip", "power": 72, "img": "/assets/weapons/flame_whip.png" },
+      { "id": "wpn25", "name": "Electro Scythe", "power": 90, "img": "/assets/weapons/electro_scythe.png" },
+      { "id": "wpn26", "name": "Gravity Bow", "power": 86, "img": "/assets/weapons/gravity_bow.png" }
+    ]
+  }
+]
